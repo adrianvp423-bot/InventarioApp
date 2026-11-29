@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "589816275618",
+    "project_id": "inventario-app-31f17",
+    "storage_bucket": "inventario-app-31f17.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:589816275618:android:9bef6e86194769e444adfb",
+        "android_client_info": {
+          "package_name": "com.example.inventarioapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "589816275618-qb6g2r1sl4ibps1rf1jfg2sr11r6v4pa.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.inventarioapp",
+            "certificate_hash": "398f1268fdc3ce78b0fea703667ef88eb87522e3"
+          }
+        },
+        {
+          "client_id": "589816275618-efdochcqtaukbrahtq49nd2tm80lvi5s.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKpSb7kKCyRUw883j5b2vWljY5Vi81dpg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "589816275618-efdochcqtaukbrahtq49nd2tm80lvi5s.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
